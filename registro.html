@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRO</title>
+    <link rel="stylesheet" href="cssglobal.css">
+</head>
+<body>
+    <header>
+        <h1>REGISTRO DE PRODUCTOS</h1>
+    </header>
+    <div class="form-container">
+        <h2>Formulario</h2>
+        <form method="POST" action="guardar_producto.php">
+            <label>Producto:</label>
+            <input type="text" name="producto" required>
+            <label>Precio:</label>
+            <input type="number" name="precio" step="0.01" required>
+            <label>Cantidad:</label>
+            <input type="number" name="cantidad" required>
+            <label>Unidad:</label>
+            <input type="text" name="unidad" required>
+            <button type="submit">Registrar</button>
+        </form>
+    </div>
+</body>
+</html>
